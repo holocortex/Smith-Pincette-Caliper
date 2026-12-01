@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "smith-pincette-caliper"
+version = "0.1.0"
+description = "Deterministic, model-free PII and secret span detector: regex shape rules, field-name cues and checksums."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Florian Kegel" }]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["pii", "secrets", "redaction", "anonymization", "regex", "ner", "baseline"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Security",
+  "Topic :: Text Processing",
+]
+
+[project.urls]
+Repository = "https://github.com/holocortex/smith-pincette-caliper"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/smith_pincette_caliper"]
