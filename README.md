@@ -7,7 +7,7 @@ Caliper is the reference the Smith-Pincette models are measured against: the pre
 ## Install
 
 ```bash
-pip install smith-pincette-caliper
+pip install git+https://github.com/holocortex/smith-pincette-caliper.git
 ```
 
 ## Use
